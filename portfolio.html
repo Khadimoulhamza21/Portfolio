@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio - Étudiant en Informatique</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl font-bold text-blue-600">Portfolio</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#accueil" class="text-gray-700 hover:text-blue-600 font-medium">Accueil</a>
+                    <a href="#apropos" class="text-gray-700 hover:text-blue-600 font-medium">À propos</a>
+                    <a href="#competences" class="text-gray-700 hover:text-blue-600 font-medium">Compétences</a>
+                    <a href="#experience" class="text-gray-700 hover:text-blue-600 font-medium">Expérience</a>
+                    <a href="#formation" class="text-gray-700 hover:text-blue-600 font-medium">Formation</a>
+                    <a href="#projets" class="text-gray-700 hover:text-blue-600 font-medium">Projets</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium">Contact</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-blue-600">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#accueil" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">Accueil</a>
+                <a href="#apropos" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">À propos</a>
+                <a href="#competences" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">Compétences</a>
+                <a href="#experience" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">Expérience</a>
+                <a href="#formation" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">Formation</a>
+                <a href="#projets" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">Projets</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-700 hover:bg-blue-50 hover:text-blue-600 rounded">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="pt-24 pb-20 bg-gradient-to-br from-blue-600 via-blue-700 to-blue-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-5xl md:text-6xl font-bold mb-4">
+                        Bonjour, je suis
+                        <span class="block text-blue-200 mt-2">Mouhamadou Lamine Dabo</span>
+                    </h2>
+                    <p class="text-xl md:text-2xl mb-6 text-blue-100">Étudiant en Génie Informatique</p>
+                    <p class="text-lg mb-8 text-blue-50">
+                        Passionné par le développement web et les nouvelles technologies. 
+                        Actuellement en Licence 2 à UNIPRO.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-blue-50 transition duration-300 shadow-lg">
+                            Me contacter
+                        </a>
+                        <a href="#projets" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition duration-300">
+                            Mes projets
+                        </a>
+                    </div>
+                </div>
+               <div class="md:w-1/2 flex justify-center">
+    <div class="relative">
+        <div class="w-64 h-64 md:w-96 md:h-96 rounded-full overflow-hidden shadow-2xl float-animation border-4 border-white">
+<img src="assets/photo-profil.jpeg" alt="Votre Nom" class="w-full h-full object-cover object-top">        </div>
+        <!-- Cercles décoratifs optionnels -->
+        <div class="absolute top-0 right-0 w-24 h-24 bg-blue-400 rounded-full -mr-8 -mt-8"></div>
+        <div class="absolute bottom-0 left-0 w-32 h-32 bg-blue-300 rounded-full -ml-10 -mb-10"></div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">À propos de moi</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <div class="bg-gradient-to-br from-blue-400 to-blue-600 p-8 rounded-2xl shadow-xl">
+                        <div class="bg-white p-6 rounded-xl">
+                            <i class="fas fa-laptop-code text-6xl text-blue-600 mb-4"></i>
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Développeur en devenir</h3>
+                            <p class="text-gray-600">Passionné par la création d'applications web modernes.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-1/2">
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        Je suis actuellement en Licence 2 en Génie Informatique à l'Université UNIPRO. 
+                        Mon parcours m'a permis d'acquérir des compétences solides en développement 
+                        web et en gestion de projets.
+                    </p>
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        J'ai effectué des stages chez TGI et travaillé chez OBAD Dress en tant que 
+                        superviseur, développant mes compétences techniques et managériales.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Mes Compétences</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-code text-3xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Frontend</h3>
+                    <div class="space-y-3">
+                        <p class="text-gray-700">• HTML/CSS</p>
+                        <p class="text-gray-700">• JavaScript</p>
+                        <p class="text-gray-700">• Tailwind CSS</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-server text-3xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Backend</h3>
+                    <div class="space-y-3">
+                        <p class="text-gray-700">• PHP</p>
+                        <p class="text-gray-700">• MySQL</p>
+                        <p class="text-gray-700">• Python</p>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg card-hover">
+                    <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6">
+                        <i class="fas fa-tools text-3xl text-blue-600"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-4">Outils</h3>
+                    <div class="space-y-3">
+                        <p class="text-gray-700">• Git/GitHub</p>
+                        <p class="text-gray-700">• VS Code</p>
+                        <p class="text-gray-700">• Management</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expérience -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Mon Expérience</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="space-y-8">
+                <div class="bg-gradient-to-r from-blue-50 to-white p-8 rounded-xl shadow-lg border-l-4 border-blue-600">
+                    <h3 class="text-2xl font-bold text-gray-800">Superviseur</h3>
+                    <p class="text-blue-600 font-semibold text-lg mb-2">OBAD Dress • 2024 - Présent</p>
+                    <p class="text-gray-700">Supervision d'équipe, gestion des opérations quotidiennes et coordination.</p>
+                </div>
+                <div class="bg-gradient-to-r from-blue-50 to-white p-8 rounded-xl shadow-lg border-l-4 border-blue-600">
+                    <h3 class="text-2xl font-bold text-gray-800">Stagiaire en Informatique</h3>
+                    <p class="text-blue-600 font-semibold text-lg mb-2">TGI • 2026</p>
+                    <p class="text-gray-700">Stage de deuxième année, développement et maintenance de systèmes.</p>
+                </div>
+                <div class="bg-gradient-to-r from-blue-50 to-white p-8 rounded-xl shadow-lg border-l-4 border-blue-600">
+                    <h3 class="text-2xl font-bold text-gray-800">Stagiaire en Informatique</h3>
+                    <p class="text-blue-600 font-semibold text-lg mb-2">TGI • 2025</p>
+                    <p class="text-gray-700">Premier stage, découverte du monde professionnel et développement web.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formation -->
+    <section id="formation" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Ma Formation</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-blue-600">
+                    <div class="flex items-start">
+                        <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center">
+                            <i class="fas fa-graduation-cap text-2xl text-white"></i>
+                        </div>
+                        <div class="ml-6">
+                            <h3 class="text-2xl font-bold text-gray-800 mb-2">Licence en Génie Informatique</h3>
+                            <p class="text-xl text-blue-600 font-semibold mb-4">Université UNIPRO • 2024 - Présent</p>
+                            <p class="text-gray-700">Formation complète en développement web, bases de données, algorithmique et réseaux.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-4">Mes Projets</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <i class="fas fa-shopping-cart text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Site E-commerce</h3>
+                        <p class="text-gray-600 mb-4">Site complet avec panier et gestion des produits.</p>
+                        <span class="text-sm bg-blue-100 text-blue-700 px-3 py-1 rounded">HTML/CSS/JS</span>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border">
+                    <div class="h-48 bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center">
+                        <i class="fas fa-tasks text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">App de Gestion</h3>
+                        <p class="text-gray-600 mb-4">Application de gestion des tâches avec authentification.</p>
+                        <span class="text-sm bg-blue-100 text-blue-700 px-3 py-1 rounded">PHP/MySQL</span>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover border">
+                    <div class="h-48 bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center">
+                        <i class="fas fa-blog text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Blog Personnel</h3>
+                        <p class="text-gray-600 mb-4">Blog avec système de commentaires et catégories.</p>
+                        <span class="text-sm bg-blue-100 text-blue-700 px-3 py-1 rounded">Tailwind/PHP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-gradient-to-br from-blue-600 via-blue-700 to-blue-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Contactez-moi</h2>
+                <div class="w-24 h-1 bg-white mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="bg-white/10 backdrop-blur-lg p-8 rounded-xl">
+                    <form class="space-y-6">
+                        <div>
+                            <input type="text" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/70" placeholder="Votre nom">
+                        </div>
+                        <div>
+                            <input type="email" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/70" placeholder="Email">
+                        </div>
+                        <div>
+                            <textarea rows="4" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/70" placeholder="Message"></textarea>
+                        </div>
+                        <button class="w-full bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50">Envoyer</button>
+                    </form>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-6">Restons en contact</h3>
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-envelope text-2xl"></i>
+                            <span>Mouhamadoulaminedabo21@gmail.com</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-phone text-2xl"></i>
+                            <span>+221 78 534 54 07</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-map-marker-alt text-2xl"></i>
+                            <span>Dakar, Sénégal</span>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-4">Réseaux sociaux</h4>
+                        <div class="flex space-x-4">
+                            <a href="Consultez le profil de Mouhamadou Lamine Dabo sur LinkedIn https://sn.linkedin.com/in/mouhamadou-lamine-dabo-07956633b" class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center hover:bg-white hover:text-blue-600 transition">
+                                <i class="fab fa-linkedin-in text-xl"></i>
+                            </a>
+                            <a href="https://github.com/" class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center hover:bg-white hover:text-blue-600 transition">
+                                <i class="fab fa-github text-xl"></i>
+                            </a>
+                            <a href="https://x.com/khadimoul_xamza?s=11" class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center hover:bg-white hover:text-blue-600 transition">
+                                <i class="fab fa-twitter text-xl"></i>
+                            </a>
+                            <a href="https://www.instagram.com/khadimoul_hamza_?igsh=eHd1ZmRrcHJmNnh4&utm_source=qr" class="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center hover:bg-white hover:text-blue-600 transition">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-gray-400">© 2026 Portfolio. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
